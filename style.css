@@ -1,0 +1,9 @@
+.container-fuid{
+  justify-content: space-around;
+  display: flex;
+  background-color: rgb(94, 145, 18);
+  padding: 12px;
+}
+.container-flui{
+  background: #FFF5ED !important;
+}
